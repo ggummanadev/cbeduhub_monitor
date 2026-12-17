@@ -15,6 +15,9 @@ export default defineConfig(({ mode }) => {
         VitePWA({
           registerType: 'autoUpdate',
           includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'masked-icon.svg'],
+          workbox: {
+            maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+          },
           manifest: {
             name: '백년서원 강사 확인서',
             short_name: '강사 확인서',
